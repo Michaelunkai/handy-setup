@@ -21,6 +21,7 @@ if (-not $js) { $bad += 'unreadable' } else {
   if ($js.reliable_paste -ne $true) { $bad += 'paste' }
   if ($js.selected_language -ne 'en') { $bad += 'lang' }
   if (($js.spoken_languages -join ',') -ne 'en') { $bad += 'spoken' }
+  if ($js.bindings.transcribe.current_binding -ne 'ctrl_left+alt_left') { $bad += 'binding' }
   if ($js.always_on_microphone -ne $true) { $bad += 'micwarm' }
 }
 if ($bad.Count -gt 0) { $status = 'DRIFT'; $notes += ('needs fix: ' + ($bad -join ',')) }
