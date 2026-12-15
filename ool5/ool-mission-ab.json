@@ -1,0 +1,21 @@
+﻿{
+    "time":  "2026-12-14T07:20:53.5997702+02:00",
+    "results":  [
+                    {
+                        "case":  "old-ub256-t7",
+                        "pp512_tps":  null,
+                        "tg128_tps":  null
+                    },
+                    {
+                        "case":  "old-ub1024-t7",
+                        "pp512_tps":  null,
+                        "tg128_tps":  null
+                    },
+                    {
+                        "case":  "old-ub2048-t7",
+                        "pp512_tps":  null,
+                        "tg128_tps":  null
+                    }
+                ],
+    "original_cmdline":  "\"F:\\backup\\AI\\llama-b13036-cuda13.5\\llama-server.exe\" --model F:\\backup\\windowsapps\\installed\\ollama\\models\\blobs\\sha256-15de1f950864ffa55ab2dcfe1da06addb69cff87e83538afed2165024d329e05 --alias hf.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M --port 21449 --no-repack --load-mode none -tb 8 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn on -b 2048 -ub 256 -t 7 --prio 0 -ngl 99 --n-cpu-moe 16 -fitt 1536 --jinja --spec-type ngram-mod "
+}

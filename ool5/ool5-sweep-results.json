@@ -1,0 +1,8 @@
+
+{"name":"A_base","ctx":32768,"ub":256,"moe":16,"fitt":1536,"loaded":true,"load_s":31,"vram_mib":"15701","gen1":22.6,"gen2":14.8,"gen_min":14.8,"prefill_tps":630.5},
+{"name":"B_ub2048","ctx":32768,"ub":2048,"moe":16,"fitt":1536,"loaded":true,"load_s":27,"vram_mib":"15608","gen1":29.2,"gen2":28.7,"gen_min":28.7,"prefill_tps":809.6},
+{"name":"C_ub2048_moe14","ctx":32768,"ub":2048,"moe":14,"fitt":1024,"loaded":true,"load_s":25,"vram_mib":"15644","gen1":28.2,"gen2":28.7,"gen_min":28.2,"prefill_tps":810.8},
+{"name":"D_ub2048_moe12","ctx":32768,"ub":2048,"moe":12,"fitt":768,"loaded":true,"load_s":27,"vram_mib":"15613","gen1":27.9,"gen2":28.2,"gen_min":27.9,"prefill_tps":4361.2},
+{"name":"E_moe14_c16k","ctx":16384,"ub":2048,"moe":14,"fitt":1024,"loaded":true,"load_s":27,"vram_mib":"15619","gen1":28.0,"gen2":29.2,"gen_min":28.0,"prefill_tps":798.9},
+{"name":"F_moe13_c16k_ub1k","ctx":16384,"ub":1024,"moe":13,"fitt":1024,"loaded":true,"load_s":27,"vram_mib":"15651","gen1":29.2,"gen2":28.9,"gen_min":28.9,"prefill_tps":783.6}
+]

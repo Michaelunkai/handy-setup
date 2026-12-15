@@ -1,0 +1,50 @@
+﻿{
+    "label":  "before",
+    "time":  "2026-12-14T06:55:02.2393057+02:00",
+    "port":  21449,
+    "predict":  256,
+    "runs":  [
+                 {
+                     "run":  1,
+                     "ttft_ms":  3916,
+                     "total_ms":  3940,
+                     "prompt_n":  55,
+                     "prompt_ms":  268,
+                     "prompt_tps":  205.1,
+                     "gen_n":  256,
+                     "gen_ms":  3553,
+                     "gen_tps":  71.8,
+                     "vram_mib":  15736,
+                     "gpu_util_pct":  44,
+                     "free_ram_gb":  36.6
+                 },
+                 {
+                     "run":  2,
+                     "ttft_ms":  3645,
+                     "total_ms":  3686,
+                     "prompt_n":  55,
+                     "prompt_ms":  134,
+                     "prompt_tps":  409.6,
+                     "gen_n":  256,
+                     "gen_ms":  3449,
+                     "gen_tps":  73.9,
+                     "vram_mib":  15746,
+                     "gpu_util_pct":  22,
+                     "free_ram_gb":  37.7
+                 },
+                 {
+                     "run":  3,
+                     "ttft_ms":  3413,
+                     "total_ms":  3433,
+                     "prompt_n":  55,
+                     "prompt_ms":  143,
+                     "prompt_tps":  384.8,
+                     "gen_n":  256,
+                     "gen_ms":  3196,
+                     "gen_tps":  79.8,
+                     "vram_mib":  15741,
+                     "gpu_util_pct":  41,
+                     "free_ram_gb":  38.1
+                 }
+             ]
+}
